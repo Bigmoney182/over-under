@@ -1,0 +1,239 @@
+# NBA 2025-26 regular season per-game (basketball-reference NBA_2026_per_game, G>=20, MP>=15; rows up to Rk ~230). Player|Team|Pos|G|MP|TRB|AST|3P|PTS (PTS added 2026-10-24)
+Luka Dončić|LAL|PG|64|35.8|7.7|8.3|4.0|33.5
+Shai Gilgeous-Alexander|OKC|PG|68|33.2|4.3|6.6|1.7|31.1
+Anthony Edwards|MIN|SG|61|35.0|5.0|3.7|3.4|28.8
+Jaylen Brown|BOS|SF|71|34.4|6.9|5.1|2.0|28.7
+Tyrese Maxey|PHI|PG|70|38.0|4.1|6.6|3.1|28.3
+Kawhi Leonard|LAC|SF|65|32.1|6.4|3.6|2.6|27.9
+Donovan Mitchell|CLE|SG|70|33.5|4.5|5.7|3.2|27.9
+Nikola Jokić|DEN|C|65|34.8|12.9|10.7|1.7|27.7
+Giannis Antetokounmpo|MIL|PF|36|28.9|9.8|5.4|0.4|27.6
+Joel Embiid|PHI|C|38|31.6|7.7|3.9|1.4|26.9
+Lauri Markkanen|UTA|PF|42|34.4|6.9|2.1|2.7|26.7
+Stephen Curry|GSW|PG|43|30.9|3.6|4.7|4.4|26.6
+Devin Booker|PHO|SG|64|33.5|3.9|6.0|1.9|26.1
+Jalen Brunson|NYK|PG|74|35.0|3.3|6.8|2.6|26.0
+Kevin Durant|HOU|SF|78|36.4|5.5|4.8|2.4|26.0
+Jamal Murray|DEN|PG|75|35.4|4.4|7.1|3.3|25.4
+Victor Wembanyama|SAS|C|64|29.2|11.5|3.1|1.9|25.0
+Deni Avdija|POR|SF|66|33.3|6.9|6.7|1.9|24.2
+Michael Porter Jr.|BRK|SF|52|32.5|7.1|3.0|3.4|24.2
+Pascal Siakam|IND|PF|62|33.2|6.6|3.8|1.7|24.0
+Cade Cunningham|DET|PG|64|33.9|5.5|9.9|2.0|23.9
+James Harden|2TM|PG|70|34.8|4.8|8.0|3.1|23.6
+Keyonte George|UTA|PG|54|33.1|3.7|6.1|2.5|23.6
+Austin Reaves|LAL|SG|51|34.5|4.7|5.5|2.3|23.3
+Jalen Johnson|ATL|SF|72|35.2|10.3|7.9|1.7|22.5
+Paolo Banchero|ORL|PF|72|34.8|8.4|5.2|1.2|22.2
+Norman Powell|MIA|SG|58|29.6|3.5|2.5|2.7|21.7
+Brandon Ingram|TOR|SF|77|33.8|5.6|3.7|1.8|21.5
+Trey Murphy III|NOP|SF|66|35.5|5.7|3.8|3.2|21.5
+Julius Randle|MIN|PF|79|33.0|6.7|5.0|1.4|21.1
+Cooper Flagg|DAL|SF|70|33.5|6.7|4.5|1.0|21.0
+Zion Williamson|NOP|PF|62|29.7|5.7|3.2|0.0|21.0
+LeBron James|LAL|SF|60|33.2|6.1|7.2|1.3|20.9
+Nickeil Alexander-Walker|ATL|SG|78|33.4|3.4|3.7|3.2|20.8
+Shaedon Sharpe|POR|SG|50|29.4|4.3|2.6|2.1|20.8
+Franz Wagner|ORL|SF|34|30.0|5.2|3.3|1.4|20.6
+Tyler Herro|MIA|SG|33|31.3|4.8|4.1|2.5|20.5
+Anthony Davis|DAL|PF|20|31.3|11.1|2.8|0.5|20.4
+Alperen Şengün|HOU|C|72|33.3|8.9|6.2|0.6|20.4
+Dillon Brooks|PHO|SF|56|30.4|3.6|1.8|2.3|20.2
+Brandon Miller|CHO|SF|65|30.3|4.9|3.3|3.1|20.2
+Bam Adebayo|MIA|C|73|32.4|10.0|3.2|1.7|20.1
+LaMelo Ball|CHO|PG|72|28.0|4.8|7.1|3.8|20.1
+Desmond Bane|ORL|SG|82|33.6|4.1|4.1|2.0|20.1
+Karl-Anthony Towns|NYK|C|75|31.0|11.9|3.0|1.5|20.1
+Jimmy Butler|GSW|SF|38|31.1|5.6|4.9|0.8|20.0
+Jalen Duren|DET|C|70|28.2|10.5|2.0|0.0|19.5
+Ja Morant|MEM|PG|20|28.5|3.3|8.1|1.0|19.5
+Jaren Jackson Jr.|2TM|C|48|30.3|5.7|2.0|1.8|19.4
+RJ Barrett|TOR|SF|57|30.3|5.3|3.3|1.7|19.3
+Zach LaVine|SAC|SG|39|31.4|2.8|2.3|2.5|19.2
+Darius Garland|2TM|PG|45|29.9|2.4|6.7|2.7|18.8
+CJ McCollum|2TM|PG|76|29.8|3.3|3.9|2.5|18.7
+De'Aaron Fox|SAS|PG|72|31.0|3.8|6.2|1.8|18.6
+Jerami Grant|POR|PF|57|29.7|3.5|2.1|2.4|18.6
+Kon Knueppel|CHO|SF|81|31.5|5.3|3.4|3.4|18.5
+DeMar DeRozan|SAC|PF|77|31.2|2.9|4.1|0.6|18.4
+Amen Thompson|HOU|PG|79|37.4|7.8|5.3|0.3|18.3
+Evan Mobley|CLE|PF|65|31.9|9.0|3.6|1.0|18.2
+Scottie Barnes|TOR|PF|80|33.5|7.5|5.9|0.9|18.1
+Jalen Green|PHO|SG|32|25.9|3.6|2.8|2.2|17.8
+Saddiq Bey|NOP|SF|72|31.2|5.6|2.5|2.1|17.7
+Bennedict Mathurin|2TM|SF|54|30.0|5.4|2.4|1.4|17.6
+Coby White|2TM|SG|50|25.0|3.4|4.0|2.3|17.4
+Kevin Porter Jr.|MIL|PG|38|33.2|5.2|7.4|1.2|17.4
+Paul George|PHI|PF|37|30.7|5.3|3.6|2.7|17.3
+Ryan Rollins|MIL|PG|74|32.1|4.6|5.6|2.5|17.3
+Miles Bridges|CHO|PF|77|31.0|5.8|3.2|1.9|17.1
+Chet Holmgren|OKC|PF|69|28.9|8.9|1.7|1.3|17.1
+Jalen Williams|OKC|SG|33|28.4|4.6|5.5|0.7|17.1
+Josh Giddey|CHI|PG|54|32.1|8.3|9.1|1.9|17.0
+Payton Pritchard|BOS|PG|79|32.4|3.9|5.2|2.7|17.0
+Andrew Nembhard|IND|PG|57|31.3|2.8|7.7|1.9|16.9
+Kristaps Porziņģis|2TM|C|32|24.0|5.2|2.5|1.7|16.7
+OG Anunoby|NYK|PF|67|33.2|5.2|2.2|2.3|16.7
+Stephon Castle|SAS|PG|68|30.0|5.3|7.4|1.2|16.7
+Grayson Allen|PHO|SG|51|28.8|3.0|3.8|3.1|16.5
+Derrick White|BOS|SG|77|34.1|4.4|5.4|2.7|16.5
+Immanuel Quickley|TOR|PG|70|31.9|4.0|5.9|2.5|16.4
+Matas Buzelis|CHI|PF|77|29.2|5.8|2.1|2.2|16.3
+Jrue Holiday|POR|PG|53|29.4|4.6|6.1|2.6|16.3
+Alex Sarr|WAS|C|48|27.2|7.4|2.7|1.0|16.3
+Aaron Gordon|DEN|PF|36|27.9|5.8|2.7|1.7|16.2
+VJ Edgecombe|PHI|SG|75|35.0|5.6|4.2|2.0|16.0
+Jabari Smith Jr.|HOU|PF|77|35.1|6.9|1.9|2.3|15.8
+Collin Sexton|2TM|SG|68|23.7|2.3|3.3|1.6|15.4
+Jarrett Allen|CLE|C|56|27.1|8.5|1.8|0.0|15.4
+Jaime Jaquez Jr.|MIA|SF|75|28.3|5.0|4.7|0.8|15.4
+Andrew Wiggins|MIA|SF|68|30.3|4.8|2.7|2.0|15.4
+Naji Marshall|DAL|SF|74|29.5|4.7|3.3|0.8|15.2
+Onyeka Okongwu|ATL|C|74|31.0|7.6|3.1|1.9|15.2
+Russell Westbrook|SAC|SF|64|29.0|5.4|6.7|2.0|15.2
+Nikola Vučević|2TM|C|64|28.4|8.4|3.3|1.6|15.1
+Anthony Black|ORL|PG|64|29.8|3.8|3.7|1.6|15.0
+Brice Sensabaugh|UTA|SF|75|23.5|3.1|1.9|2.2|14.9
+Ayo Dosunmu|2TM|SG|69|27.3|3.4|3.6|1.8|14.8
+Kyshawn George|WAS|SF|48|29.0|5.1|4.5|2.1|14.8
+Jaden McDaniels|MIN|PF|73|31.7|4.2|2.7|1.4|14.8
+Peyton Watson|DEN|SF|54|29.6|4.9|2.1|1.5|14.6
+Mikal Bridges|NYK|SF|82|32.8|3.8|3.7|1.9|14.4
+Anfernee Simons|2TM|SG|55|24.9|2.5|2.4|2.7|14.3
+Jeremiah Fears|NOP|PG|82|25.8|3.7|3.4|1.2|14.3
+Scoot Henderson|POR|PG|30|24.9|2.7|3.7|1.9|14.2
+P.J. Washington|DAL|PF|56|31.0|7.0|1.8|1.4|14.2
+Ivica Zubac|2TM|C|48|30.1|10.6|2.2|0.0|14.1
+Tre Jones|CHI|PG|65|27.0|3.1|5.4|0.6|14.1
+Kelly Oubre Jr.|PHI|SF|50|31.5|5.0|1.6|1.7|14.1
+Santi Aldama|MEM|PF|43|27.9|6.7|2.9|1.6|14.0
+Keegan Murray|SAC|PF|23|34.5|5.7|1.7|1.3|14.0
+Devin Vassell|SAS|SG|67|30.5|4.0|2.5|2.5|13.9
+Ace Bailey|UTA|SF|72|27.6|4.2|1.8|1.9|13.8
+Aaron Nesmith|IND|SF|45|29.7|4.2|1.9|2.3|13.8
+Brandin Podziemski|GSW|SG|82|28.5|5.1|3.7|1.9|13.8
+Jalen Suggs|ORL|PG|57|27.6|3.9|5.5|2.1|13.8
+De'Andre Hunter|2TM|SF|45|26.1|4.1|2.0|1.7|13.7
+Bobby Portis|MIL|PF|67|24.2|6.4|1.6|2.0|13.7
+John Collins|LAC|PF|69|27.1|5.3|1.0|1.3|13.6
+Cedric Coward|MEM|SG|62|25.8|5.9|2.8|1.5|13.6
+Ajay Mitchell|OKC|SG|57|25.8|3.3|3.6|1.1|13.6
+Naz Reid|MIN|C|77|26.1|6.2|2.2|2.1|13.6
+Cam Thomas|2TM|SG|42|21.0|1.7|2.6|1.2|13.5
+Tim Hardaway Jr.|DEN|SG|80|26.6|2.6|1.4|2.8|13.5
+Reed Sheppard|HOU|SG|82|26.2|2.9|3.4|2.8|13.5
+Toumani Camara|POR|PF|82|33.3|5.1|2.5|2.7|13.4
+Quentin Grimes|PHI|SG|75|29.4|3.6|3.3|1.7|13.4
+Jordan Poole|NOP|PG|39|23.9|2.0|3.1|2.5|13.4
+Tobias Harris|DET|PF|63|27.7|5.1|2.5|1.3|13.3
+Keldon Johnson|SAS|SF|82|23.3|5.4|1.4|1.2|13.2
+Jaylon Tyson|CLE|SG|66|26.9|5.1|2.2|2.0|13.2
+Kyle Kuzma|MIL|PF|69|26.2|4.5|2.7|1.2|13.0
+Brandon Williams|DAL|PG|66|22.2|2.9|3.9|0.5|13.0
+Sam Merrill|CLE|SG|52|26.5|2.6|2.4|3.0|12.8
+Collin Gillespie|PHO|PG|80|28.5|4.1|4.6|2.9|12.7
+Deandre Ayton|LAL|C|72|27.2|8.0|0.8|0.0|12.5
+GG Jackson II|MEM|PF|55|21.4|4.3|1.5|1.2|12.5
+Malik Monk|SAC|SG|62|22.0|1.9|3.0|2.0|12.5
+Maxime Raynaud|SAC|C|74|26.5|7.5|1.4|0.3|12.5
+Jaylen Wells|MEM|SG|69|26.4|3.2|1.6|1.9|12.5
+Max Christie|DAL|SG|77|29.1|3.2|2.0|2.3|12.3
+Noah Clowney|BRK|PF|66|27.0|4.1|1.6|2.0|12.3
+De'Anthony Melton|GSW|PG|49|23.0|3.2|2.6|1.5|12.3
+Jonathan Kuminga|2TM|PF|36|23.1|5.6|2.3|1.0|12.2
+Donte DiVincenzo|MIN|SG|82|30.4|4.1|3.8|3.0|12.2
+Cameron Johnson|DEN|SF|54|30.5|3.8|2.4|2.0|12.2
+Tre Johnson|WAS|SG|60|24.1|2.8|2.0|1.9|12.2
+Duncan Robinson|DET|SG|77|27.4|2.7|2.1|2.9|12.2
+Donovan Clingan|POR|C|77|27.2|11.6|2.1|1.1|12.1
+Moses Moody|GSW|SG|60|25.7|3.3|1.6|2.5|12.1
+Christian Braun|DEN|SG|44|31.8|4.8|2.7|1.0|12.0
+Josh Hart|NYK|SF|66|30.2|7.4|4.8|1.5|12.0
+Miles McBride|NYK|SG|41|26.3|2.4|2.6|2.7|12.0
+Dyson Daniels|ATL|SG|76|33.2|6.8|5.9|0.3|11.9
+Myles Turner|MIL|C|71|26.9|5.3|1.5|2.1|11.9
+Wendell Carter Jr.|ORL|C|78|29.3|7.4|2.0|0.9|11.8
+Dylan Harper|SAS|SG|69|22.6|3.4|3.9|0.9|11.8
+Nic Claxton|BRK|C|69|27.8|6.9|3.7|0.0|11.7
+Isaiah Collier|UTA|PG|59|25.7|2.5|7.2|0.5|11.7
+Bilal Coulibaly|WAS|SG|56|26.2|4.3|2.6|1.2|11.7
+Derik Queen|NOP|C|81|25.0|7.1|3.7|0.3|11.7
+Klay Thompson|DAL|SF|69|21.7|2.1|1.4|2.9|11.7
+Mark Williams|PHO|C|60|23.6|8.0|1.0|0.0|11.7
+Obi Toppin|IND|PF|24|17.7|4.4|2.3|1.5|11.6
+Jarace Walker|IND|PF|76|25.7|5.1|2.5|1.8|11.6
+Rui Hachimura|LAL|PF|68|28.3|3.3|0.8|1.7|11.5
+Kyle Filipowski|UTA|C|77|23.4|7.2|2.6|1.0|11.4
+Pelle Larsson|MIA|SG|70|26.4|3.5|3.4|0.9|11.4
+Sandro Mamukelashvili|TOR|C|80|21.9|4.9|1.9|1.4|11.2
+Julian Champagnie|SAS|SF|82|27.6|5.8|1.5|2.4|11.1
+Isaiah Joe|OKC|SG|71|21.2|2.5|1.3|2.5|11.1
+Cam Spencer|MEM|SG|72|23.8|2.5|5.6|2.0|11.1
+Kel'el Ware|MIA|C|77|22.1|9.0|0.7|1.2|11.1
+Rudy Gobert|MIN|C|76|31.3|11.5|1.7|0.0|10.9
+Jusuf Nurkić|UTA|C|41|26.4|10.4|4.8|0.6|10.9
+Dennis Schröder|2TM|PG|70|24.2|2.7|4.9|1.1|10.8
+Daeqwon Plowden|SAC|SG|32|26.4|3.0|1.3|1.9|10.8
+Bub Carrington|WAS|PG|82|27.7|3.4|4.6|2.1|10.7
+Jakob Poeltl|TOR|C|46|25.0|7.0|2.0|0.0|10.7
+Jock Landale|2TM|C|68|22.1|5.7|1.7|1.1|10.6
+Marvin Bagley III|2TM|PF|60|20.0|6.1|1.4|0.4|10.5
+Tari Eason|HOU|PF|60|25.8|6.3|1.5|1.6|10.5
+A.J. Green|MIL|SG|78|29.1|2.7|1.9|3.0|10.4
+Caleb Love|POR|SG|49|20.7|2.3|2.5|1.9|10.4
+Egor Dëmin|BRK|PG|52|25.2|3.2|3.3|2.4|10.3
+Will Riley|WAS|SF|74|22.1|2.9|2.0|1.1|10.3
+Khris Middleton|2TM|SF|63|22.8|3.7|2.8|1.1|10.2
+Neemias Queta|BOS|C|76|25.3|8.4|1.7|0.0|10.2
+D'Angelo Russell|DAL|PG|26|19.0|2.3|4.0|1.3|10.2
+Jalen Smith|CHI|C|53|20.7|6.7|1.2|1.5|10.2
+Ziaire Williams|BRK|SF|56|22.9|2.4|1.1|1.5|10.2
+Precious Achiuwa|SAC|C|73|23.9|6.7|1.4|0.4|10.1
+Derrick Jones Jr.|LAC|SF|50|27.0|3.5|1.4|1.1|10.1
+Kevin Huerter|2TM|SF|69|22.4|3.5|2.6|1.4|10.0
+Jordan Miller|LAC|SF|60|22.1|3.0|2.3|0.6|10.0
+Olivier-Maxence Prosper|MEM|PF|53|18.6|3.5|1.0|1.1|10.0
+Isaiah Stewart|DET|C|58|22.7|5.0|1.1|0.7|10.0
+Harrison Barnes|SAS|PF|77|25.8|2.8|1.9|1.8|9.9
+Tristan Da Silva|ORL|SF|77|24.7|3.7|1.6|1.6|9.9
+Ausar Thompson|DET|SF|73|26.0|5.7|3.1|0.1|9.9
+Royce O'Neale|PHO|SF|78|28.4|4.8|2.7|2.7|9.8
+Micah Potter|IND|C|47|19.3|5.0|1.5|1.5|9.7
+Javon Small|MEM|PG|41|20.2|3.1|3.7|1.5|9.7
+Zaccharie Risacher|ATL|SF|67|22.4|3.8|1.1|1.4|9.6
+Daniel Gafford|DAL|C|55|21.7|6.9|1.1|0.0|9.5
+Jay Huff|IND|C|82|21.0|4.0|1.5|1.5|9.5
+T.J. McConnell|IND|PG|56|17.2|2.2|5.1|0.3|9.4
+Svi Mykhailiuk|UTA|SF|50|23.1|2.5|1.9|2.0|9.4
+Aaron Wiggins|OKC|SG|65|21.8|3.1|1.7|1.5|
+# OPP 2025-26 (basketball-reference NBA_2026.html Opponent Per Game): Team|G|oppTRB|oppAST|opp3P|opp3PA|oppPTS|PACE (oppPTS added 2026-10-24; pace not readable)
+OPP|BOS|82|41.2|24.7|14.0|39.1|107.2|
+OPP|OKC|82|45.2|25.0|14.3|38.9|107.9|
+OPP|DET|82|40.5|23.5|12.7|36.8|109.6|
+OPP|HOU|82|39.5|24.5|12.4|35.3|110.0|
+OPP|NYK|82|40.5|25.0|13.9|38.4|110.1|
+OPP|PHO|82|43.7|25.1|12.2|35.1|111.1|
+OPP|CHO|82|39.3|25.9|12.8|35.7|111.2|
+OPP|SAS|82|42.6|26.2|13.0|36.9|111.5|
+OPP|TOR|82|42.9|24.5|12.5|35.9|111.8|
+OPP|LAC|82|42.4|26.1|13.3|36.4|112.6|
+OPP|MIN|82|43.7|26.0|12.1|34.0|114.6|
+OPP|LAL|82|41.0|27.4|12.8|36.4|114.6|
+OPP|GSW|82|44.2|27.1|12.9|35.9|115.2|
+OPP|ORL|82|43.3|25.3|12.1|34.3|115.1|
+OPP|CLE|82|43.2|26.9|14.2|38.1|115.4|
+OPP|POR|82|43.0|26.4|12.5|35.0|115.8|
+OPP|BRK|82|43.6|27.5|12.5|32.9|115.9|
+OPP|ATL|82|45.2|26.6|12.9|36.3|116.0|
+OPP|PHI|82|45.3|27.6|13.4|37.9|116.1|
+OPP|MIL|82|44.5|27.9|14.8|39.5|116.8|
+OPP|DEN|82|42.8|27.5|13.6|39.1|116.9|
+OPP|MIA|82|46.4|27.5|14.0|39.0|118.5|
+OPP|DAL|82|46.8|28.4|12.8|36.5|119.6|
+OPP|NOP|82|45.8|28.1|14.2|40.5|120.0|
+OPP|IND|82|46.7|26.4|12.1|34.1|120.4|
+OPP|MEM|82|46.8|28.2|14.0|38.6|120.7|
+OPP|SAC|82|43.9|28.0|13.8|36.5|121.0|
+OPP|CHI|82|45.7|28.8|14.1|38.2|121.5|
+OPP|WAS|82|47.8|29.4|13.7|37.2|124.9|
+OPP|UTA|82|45.7|30.7|15.3|41.1|126.0|
