@@ -2,40 +2,40 @@
  "_note": "shift added to model chance per group; fine = per line + venue, applied by adjust.py; refit every Thursday",
  "groups": {
   "NBA|Assists|all": {
-   "n": 272,
-   "hit": 0.511,
-   "expected": 0.459,
-   "shift": 0.038
+   "n": 412,
+   "hit": 0.49,
+   "expected": 0.468,
+   "shift": 0.018
   },
   "NBA|PRA|all": {
-   "n": 314,
-   "hit": 0.433,
-   "expected": 0.449,
-   "shift": -0.012
+   "n": 450,
+   "hit": 0.464,
+   "expected": 0.443,
+   "shift": 0.018
   },
   "NBA|Points|all": {
-   "n": 331,
-   "hit": 0.45,
-   "expected": 0.467,
-   "shift": -0.013
+   "n": 450,
+   "hit": 0.462,
+   "expected": 0.462,
+   "shift": 0.0
   },
   "NBA|Rebounds|all": {
-   "n": 350,
-   "hit": 0.48,
-   "expected": 0.47,
-   "shift": 0.008
+   "n": 494,
+   "hit": 0.46,
+   "expected": 0.466,
+   "shift": -0.006
   },
   "NBA|Threes|all": {
-   "n": 269,
-   "hit": 0.55,
-   "expected": 0.473,
-   "shift": 0.056
+   "n": 412,
+   "hit": 0.534,
+   "expected": 0.483,
+   "shift": 0.041
   },
   "NHL|Assists|0.5": {
-   "n": 378,
-   "hit": 0.421,
-   "expected": 0.412,
-   "shift": 0.007
+   "n": 432,
+   "hit": 0.412,
+   "expected": 0.411,
+   "shift": 0.001
   },
   "NHL|Assists|1.5+": {
    "n": 1,
@@ -44,95 +44,113 @@
    "shift": 0.0
   },
   "NHL|Goals|0.5": {
-   "n": 450,
-   "hit": 0.273,
-   "expected": 0.247,
-   "shift": 0.022
+   "n": 506,
+   "hit": 0.271,
+   "expected": 0.251,
+   "shift": 0.017
   },
   "NHL|Points|0.5": {
-   "n": 577,
-   "hit": 0.518,
-   "expected": 0.536,
-   "shift": -0.015
+   "n": 664,
+   "hit": 0.506,
+   "expected": 0.531,
+   "shift": -0.021
   },
   "NHL|Points|1.5+": {
-   "n": 40,
-   "hit": 0.5,
-   "expected": 0.392,
-   "shift": 0.031
+   "n": 47,
+   "hit": 0.447,
+   "expected": 0.391,
+   "shift": 0.018
   },
   "NHL|SOG|1.5": {
-   "n": 277,
-   "hit": 0.599,
-   "expected": 0.525,
-   "shift": 0.055
+   "n": 323,
+   "hit": 0.582,
+   "expected": 0.529,
+   "shift": 0.041
   },
   "NHL|SOG|2.5+": {
-   "n": 127,
-   "hit": 0.441,
-   "expected": 0.44,
-   "shift": 0.001
+   "n": 147,
+   "hit": 0.442,
+   "expected": 0.448,
+   "shift": -0.003
   }
  },
  "fine": {
-  "NBA|Rebounds|3.5|Road": {
+  "NBA|Assists|2.5|Road": {
    "n": 48,
-   "hit": 0.438,
-   "expected": 0.496,
-   "shift": -0.016
-  },
-  "NBA|Rebounds|4.5|Home": {
-   "n": 40,
-   "hit": 0.45,
-   "expected": 0.47,
-   "shift": -0.006
-  },
-  "NBA|Threes|1.5|Home": {
-   "n": 78,
-   "hit": 0.577,
-   "expected": 0.496,
-   "shift": 0.009
-  },
-  "NBA|Threes|2.5|Home": {
-   "n": 43,
-   "hit": 0.558,
-   "expected": 0.477,
-   "shift": 0.006
-  },
-  "NBA|Threes|2.5|Road": {
-   "n": 56,
-   "hit": 0.536,
-   "expected": 0.43,
-   "shift": 0.014
-  },
-  "NHL|Goals|0.5|Home": {
-   "n": 239,
-   "hit": 0.305,
-   "expected": 0.262,
-   "shift": 0.013
-  },
-  "NHL|Goals|0.5|Road": {
-   "n": 211,
-   "hit": 0.237,
-   "expected": 0.229,
+   "hit": 0.458,
+   "expected": 0.475,
    "shift": -0.008
   },
-  "NHL|SOG|1.5|Home": {
-   "n": 149,
-   "hit": 0.617,
-   "expected": 0.543,
-   "shift": 0.01
+  "NBA|Assists|3.5|Home": {
+   "n": 51,
+   "hit": 0.51,
+   "expected": 0.462,
+   "shift": 0.008
   },
-  "NHL|SOG|1.5|Road": {
-   "n": 126,
-   "hit": 0.571,
-   "expected": 0.497,
+  "NBA|Rebounds|3.5|Home": {
+   "n": 58,
+   "hit": 0.5,
+   "expected": 0.474,
    "shift": 0.009
   },
-  "NHL|SOG|2.5|Home": {
-   "n": 45,
-   "hit": 0.533,
-   "expected": 0.487,
+  "NBA|Rebounds|4.5|Road": {
+   "n": 58,
+   "hit": 0.379,
+   "expected": 0.451,
+   "shift": -0.018
+  },
+  "NBA|Threes|1.5|Road": {
+   "n": 111,
+   "hit": 0.568,
+   "expected": 0.489,
+   "shift": 0.016
+  },
+  "NBA|Threes|2.5|Home": {
+   "n": 68,
+   "hit": 0.471,
+   "expected": 0.485,
+   "shift": -0.017
+  },
+  "NBA|Threes|2.5|Road": {
+   "n": 86,
+   "hit": 0.523,
+   "expected": 0.455,
+   "shift": 0.01
+  },
+  "NHL|Assists|0.5|Home": {
+   "n": 242,
+   "hit": 0.409,
+   "expected": 0.42,
+   "shift": -0.007
+  },
+  "NHL|Assists|0.5|Road": {
+   "n": 190,
+   "hit": 0.416,
+   "expected": 0.401,
+   "shift": 0.008
+  },
+  "NHL|Goals|0.5|Home": {
+   "n": 272,
+   "hit": 0.298,
+   "expected": 0.264,
+   "shift": 0.011
+  },
+  "NHL|Goals|0.5|Road": {
+   "n": 234,
+   "hit": 0.239,
+   "expected": 0.236,
+   "shift": -0.008
+  },
+  "NHL|Points|0.5|Home": {
+   "n": 327,
+   "hit": 0.514,
+   "expected": 0.544,
+   "shift": -0.006
+  },
+  "NHL|SOG|1.5|Road": {
+   "n": 148,
+   "hit": 0.568,
+   "expected": 0.506,
    "shift": 0.01
   }
  }
